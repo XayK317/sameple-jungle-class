@@ -58,7 +58,7 @@ export default async function RecipeDetail() {
         <div class="detail-header">
           <div class="detail-photo">
             <h1>${UI.escape(recipe.name)}</h1>
-            <img src="${UI.escape(recipe.image)}" alt="${UI.escape(recipe.name)}" class="detail-image" />
+            <img src="${UI.escape(RecipeService.imageUrl(recipe.image))}" alt="${UI.escape(recipe.name)}" class="detail-image" />
           </div>
           
           <div class="detail-info">

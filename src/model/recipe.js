@@ -1,7 +1,7 @@
 export class RecipeService {
   static async getAllRecipes() {
     try {
-      const response = await fetch("/recipes.json");
+      const response = await fetch("./recipes.json");
       if (!response.ok) throw new Error(`Unable to load recipes (${response.status})`);
       const recipes = await response.json();
       return { success: true, data: [...recipes, ...this.getUserRecipes()] };
@@ -69,5 +69,9 @@ export class RecipeService {
 
   static getUserRecipes() {
     return JSON.parse(localStorage.getItem("userRecipes") || "[]");
+  }
+
+  static imageUrl(image) {
+    return image === "/images/recipe-pizza.jpg" ? "./images/recipe-pizza.jpg" : image;
   }
 }

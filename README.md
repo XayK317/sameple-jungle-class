@@ -11,6 +11,8 @@ npm run dev
 
 Open the address printed by Vite. Run `npm run build` for a production build, or `npm run preview` to preview it locally.
 
+To deploy, upload the contents of `dist` (including `recipes.json`, `assets`, `images`, and `fonts`) to the app's web directory. The production build supports hosting in a subdirectory.
+
 ## Firebase login
 
 The project contains Firebase configuration in `src/model/firebase.js`. In the corresponding Firebase Console project:
@@ -31,3 +33,5 @@ Created recipes are saved in the current browser's `localStorage`, not Firebase.
 Routes use URL hashes: `#home`, `#recipes`, `#login` (also `#signup`), `#your-recipes`, `#recipe-create`, `#recipe/:id`, `#recipe-edit/:id`, `#about`, and `#contact`.
 
 The layouts use the supplied desktop, tablet, and mobile design exports and assets. Existing search, category, and contact controls are retained in addition to the reference layouts.
+
+[View the live site](https://in-info-web4.luddy.indianapolis.iu.edu/~xkyser/jungle/#home)

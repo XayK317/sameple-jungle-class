@@ -134,7 +134,7 @@ export function init() {
     try {
       const id = Number(window.location.hash.split("/")[1]);
       const existing = isEdit ? RecipeService.getUserRecipes().find(item => item.id === id) : null;
-      const image = file ? await readImage(file) : document.getElementById("recipeImage").value.trim() || existing?.image || "/images/recipe-pizza.jpg";
+      const image = file ? await readImage(file) : document.getElementById("recipeImage").value.trim() || existing?.image || "./images/recipe-pizza.jpg";
       const recipe = {
         name: document.getElementById("recipeName").value.trim(),
         category: document.getElementById("recipeCategory").value,

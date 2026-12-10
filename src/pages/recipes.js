@@ -8,15 +8,15 @@ export function recipeCard(recipe, owned = false) {
   return `
     <article class="recipe-card" data-category="${UI.escape(recipe.category)}">
       <div class="recipe-image-wrap">
-        <img src="${UI.escape(recipe.image)}" alt="${name}" class="recipe-image" />
+        <img src="${UI.escape(RecipeService.imageUrl(recipe.image))}" alt="${name}" class="recipe-image" />
         ${owned ? `<a class="recipe-view-button" href="#recipe/${id}">View</a>` : ""}
       </div>
       <div class="recipe-content">
         <h3><a href="#recipe/${id}">${name}</a></h3>
         <p>${UI.escape(recipe.description)}</p>
         <div class="recipe-meta">
-          <span><img src="/images/time.svg" alt="" />${UI.escape(recipe.prepTime)}</span>
-          <span><img src="/images/servings.svg" alt="" />${UI.escape(recipe.servings)} servings</span>
+          <span><img src="./images/time.svg" alt="" />${UI.escape(recipe.prepTime)}</span>
+          <span><img src="./images/servings.svg" alt="" />${UI.escape(recipe.servings)} servings</span>
         </div>
       </div>
       ${owned ? `<div class="recipe-actions"><a href="#recipe-edit/${id}">Edit Recipe</a><button type="button" class="delete-recipe" data-id="${id}">Delete</button></div>` : ""}
