@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jungle Cook - Recipe Management</title>
+  </head>
+  <body>
+    <header class="navbar" id="navbar">
+      <div class="navbar-container">
+        <a class="navbar-brand" href="#home" aria-label="The Jungle Cook home">
+          <span class="logo" aria-hidden="true">
+            <span class="logo-dots"><i></i><i></i><i></i><i></i></span>
+            <span class="logo-name">The Jungle Cook</span>
+          </span>
+        </a>
+        
+        <nav class="nav-menu" id="navMenu">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#recipes" class="nav-link">Browse</a>
+          <a href="#recipe-create" class="nav-link">Create Recipe</a>
+          <a href="#your-recipes" id="yourRecipesLink" class="nav-link" style="display: none;">Your Recipes</a>
+          <a href="#" id="authLink" class="nav-link auth-link">Login</a>
+          <a href="#" id="logoutLink" class="nav-link auth-link" style="display: none;">Logout</a>
+        </nav>
+
+        <button class="hamburger" id="hamburger" type="button" aria-label="Toggle navigation" aria-controls="navMenu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="app" class="app-container">
+      <!-- Page content will be loaded here -->
+    </main>
+
+    <footer class="footer">
+      <p>Copyright &copy; 2019 The Jungle Cook</p>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#login">Login</a>
+        <a href="#recipes">Recipes by Category</a>
+        <a href="#about">Privacy and Copyright</a>
+        <a href="#recipe-create">Create Recipe</a>
+        <a href="#your-recipes">Your Recipes</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="social-links">
+        <a href="https://www.facebook.com/" aria-label="Facebook"><img src="/images/facebook.svg" alt="" /></a>
+        <a href="https://www.instagram.com/" aria-label="Instagram"><img src="/images/instagram.svg" alt="" /></a>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

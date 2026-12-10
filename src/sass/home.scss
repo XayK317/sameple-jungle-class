@@ -1,0 +1,249 @@
+.home {
+  width: 100%;
+  background-color: #a7e8bd;
+}
+
+.home-hero {
+  position: relative;
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  overflow: hidden;
+  background:
+    linear-gradient(rgba(185, 59, 52, 0.48), rgba(185, 59, 52, 0.48)),
+    url("../assets/hero.jpg") center 48% / cover no-repeat;
+}
+
+.hero-circles {
+  position: relative;
+  width: min(620px, 88vw);
+  aspect-ratio: 1 / 0.78;
+}
+
+.hero-bubble {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  text-align: center;
+  text-decoration: none;
+  line-height: 1.2;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+
+  p {
+    margin: 0;
+  }
+}
+
+.hero-bubble-main {
+  z-index: 1;
+  top: 20%;
+  left: 25%;
+  width: 48%;
+  aspect-ratio: 1;
+  padding: 0 10%;
+  background: #ffd972;
+  color: #111;
+
+  h1 {
+    margin: 0 0 12px;
+    font-size: clamp(23px, 3vw, 34px);
+    font-style: italic;
+    white-space: nowrap;
+  }
+
+  p {
+    max-width: 205px;
+    font-size: clamp(12px, 1.2vw, 15px);
+  }
+}
+
+.hero-bubble-small {
+  z-index: 2;
+  top: 5%;
+  right: 8%;
+  width: 26%;
+  aspect-ratio: 1;
+  padding: 0 6px;
+  background: #efa7a7;
+  font-size: clamp(11px, 1.1vw, 14px);
+
+  a {
+    margin-top: 6px;
+    font-weight: 700;
+    text-underline-offset: 2px;
+  }
+}
+
+.featured-recipes {
+  width: min(1160px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: 44px 0 70px;
+
+  h2 {
+    margin: 0 0 26px;
+    font-size: 32px;
+    font-style: italic;
+  }
+
+  .recipe-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 28px;
+  }
+
+  .home-recipe-link {
+    height: 155px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    overflow: hidden;
+    background: #fff;
+    border-radius: 4px;
+    box-shadow: var(--shadow);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+    &:hover {
+      color: #111;
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .recipe-image {
+      width: 100%;
+      height: 155px;
+      object-fit: cover;
+    }
+
+    .recipe-info {
+      padding: 16px;
+
+      h3 {
+        margin: 0 0 5px;
+        font-size: 23px;
+        font-style: italic;
+      }
+
+      .recipe-category {
+        display: block;
+        font-size: 13px;
+        font-weight: 700;
+      }
+
+      p {
+        margin: 8px 0 0;
+        font-size: 13px;
+        line-height: 1.35;
+      }
+    }
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 1024px) {
+  .featured-recipes {
+    width: min(900px, calc(100% - 40px));
+
+    .recipe-grid {
+      gap: 18px;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .home-hero {
+    min-height: 100svh;
+    background-position: center;
+  }
+
+  .hero-circles {
+    width: min(430px, 96vw);
+    aspect-ratio: 1 / 1;
+    margin-top: 30px;
+  }
+
+  .hero-bubble-main {
+    top: 25%;
+    left: 15%;
+    width: 48%;
+    padding: 0 10%;
+
+    h1 {
+      font-size: clamp(18px, 4vw, 24px);
+    }
+  }
+
+  .hero-bubble-small {
+    top: 9%;
+    right: 8%;
+    width: 28%;
+    padding: 0 6px;
+    font-size: 12px;
+  }
+
+  .featured-recipes {
+    width: calc(100% - 32px);
+    padding: 32px 0 48px;
+
+    h2 {
+      font-size: 27px;
+    }
+
+    .recipe-grid {
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-circles {
+    width: 100vw;
+  }
+
+  .hero-bubble-main {
+    top: 28%;
+    left: 24%;
+    width: 48%;
+    padding: 0 10%;
+
+    h1 {
+      font-size: 20px;
+    }
+
+    p {
+      font-size: 12px;
+    }
+  }
+
+  .hero-bubble-small {
+    top: 10%;
+    right: 8%;
+    width: 26%;
+    padding: 0 6px;
+    font-size: 11px;
+  }
+
+  .featured-recipes .home-recipe-link {
+    grid-template-columns: 42% 58%;
+
+    .recipe-info {
+      padding: 12px;
+
+      h3 {
+        font-size: 20px;
+      }
+    }
+  }
+}

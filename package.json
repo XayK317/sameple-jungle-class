@@ -1,0 +1,20 @@
+{
+  "name": "junglecook",
+  "version": "1.0.0",
+  "description": "Jungle Cook - Recipe Management Application",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^8.3.4",
+    "sass": "^1.106.1"
+  },
+  "dependencies": {
+    "firebase": "^13.1.0"
+  }
+}
+

@@ -1,0 +1,154 @@
+.footer {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 40px 20px 20px;
+  margin-top: 60px;
+}
+
+.footer-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  margin-bottom: 20px;
+
+  .footer-section {
+    h4 {
+      color: var(--accent-color);
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 14px;
+      line-height: 1.6;
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    ul {
+      list-style: none;
+
+      li {
+        margin-bottom: 8px;
+
+        a {
+          color: rgba(255, 255, 255, 0.9);
+
+          &:hover {
+            color: var(--accent-color);
+          }
+        }
+      }
+    }
+
+    .social-links {
+      display: flex;
+      gap: 15px;
+
+      a {
+        display: inline-block;
+        width: 40px;
+        height: 40px;
+        background-color: var(--accent-color);
+        color: var(--primary-color);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 600;
+        transition: all 0.3s ease;
+
+        &:hover {
+          background-color: white;
+          transform: translateY(-3px);
+        }
+      }
+    }
+  }
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding-top: 20px;
+  text-align: center;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.8);
+
+  p {
+    margin: 0;
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer {
+    padding: 30px 15px 15px;
+  }
+
+  .footer-content {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-content {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-bottom {
+    font-size: 12px;
+  }
+}
+
+.footer {
+  margin-top: 0;
+  padding: 30px 24px 16px;
+  background: #a7e8bd;
+  color: #111;
+  border-top: 1px solid rgba(17, 17, 17, 0.2);
+
+  h4 {
+    color: #111;
+    font-family: "Caveat", cursive;
+    font-size: 21px;
+  }
+
+  p,
+  a {
+    color: #111;
+  }
+
+  .footer-content {
+    max-width: 1120px;
+    margin-bottom: 14px;
+  }
+
+  .footer-section p,
+  .footer-section ul li a {
+    font-size: 13px;
+  }
+
+  .footer-section .social-links a {
+    width: 32px;
+    height: 32px;
+    background: #ffd972;
+    color: #111;
+
+    img {
+      width: 16px;
+      height: 16px;
+    }
+  }
+
+  .footer-bottom {
+    border-top-color: rgba(17, 17, 17, 0.2);
+    color: #111;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-content {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
